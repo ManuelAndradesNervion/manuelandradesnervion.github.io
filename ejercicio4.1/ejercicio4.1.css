@@ -1,0 +1,82 @@
+.Actividad1 {
+    background-color: #2755b8;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#parrafo1 {
+    color: white;
+    font-size: 20px;
+    text-align: left;
+    font-style: italic;
+    font-family: Arial, sans-serif;
+}
+
+#parrafo2 {
+    color: rgb(212, 9, 9);
+    font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Times New Roman', serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#parrafo3 {
+    color: rgb(216, 39, 172);
+    font-size: 16px;
+    text-align: right;
+    text-decoration: underline;
+    font-family: 'Courier New', monospace;
+}
+
+#parrafo4 {
+    color: rgb(236, 183, 36);
+    font-size: 14px;
+    text-align: justify;
+    text-transform: uppercase;
+    font-family: 'Verdana', sans-serif;
+}
+
+.Actividad2 {
+    background-color: #d657a5;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#primerDiv {
+    background-color: rgb(223, 35, 35);
+    width: 100px;
+    height: 50px;
+    display: inline;
+}
+
+#enlace1 {
+    color: white;
+    text-decoration: none;
+}
+
+#segundoDiv {
+    background-color: rgb(248, 104, 9);
+    width: 100px;
+    height: 50px;
+    font-color: white;
+    display: inline;
+}
+
+#enlace2 {
+    color: white;
+    text-decoration: none;
+}
+
+#tercerDiv {
+    background-color: rgb(238, 190, 32);
+    width: 100px;
+    height: 50px;
+    font-color: white;
+    display: inline;
+}
+
+#enlace3 {
+    color: white;
+    text-decoration: none;
+}
