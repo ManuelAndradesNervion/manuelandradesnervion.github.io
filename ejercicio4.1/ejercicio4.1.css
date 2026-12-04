@@ -43,40 +43,127 @@
     border-radius: 5px;
 }
 
-#primerDiv {
-    background-color: rgb(223, 35, 35);
-    width: 100px;
-    height: 50px;
-    display: inline;
+#textosDivs {
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    text-align: left;
+    font-family: Arial, serif;
+}
+
+#primerContenedorDivs {
+    background-color: rgb(201, 233, 142);
+    width: 400px;
+    height: 200px;
+    border-radius: 5px;
+    display: inline-block;
 }
 
 #enlace1 {
-    color: white;
-    text-decoration: none;
-}
-
-#segundoDiv {
-    background-color: rgb(248, 104, 9);
-    width: 100px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(158, 30, 30);
+    font-size: 18px;
     height: 50px;
-    font-color: white;
-    display: inline;
+    width: 100px;
+    display:inline-block;
 }
 
 #enlace2 {
-    color: white;
-    text-decoration: none;
-}
-
-#tercerDiv {
-    background-color: rgb(238, 190, 32);
-    width: 100px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(21, 134, 21);
+    font-size: 18px;
     height: 50px;
-    font-color: white;
-    display: inline;
+    width: 100px;
+    display:inline-block;
 }
 
 #enlace3 {
-    color: white;
+    color: rgb(255, 255, 255);
+    background-color: rgb(30, 30, 158);
+    font-size: 18px;
+    height: 50px;
+    width: 100px;
+    display:inline-block;
+}
+
+#segundoContenedorDivs {
+    background-color: rgb(142, 233, 201);
+    width: 400px;
+    height: 200px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+#enlace4 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(158, 30, 30);
+    font-size: 18px;
+    height: 50px;
+    width: 100px;
+    display: block;
+}
+
+#enlace5 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(30, 158, 30);
+    font-size: 18px;
+    height: 50px;
+    width: 100px;
+    display: block;
+}
+
+#enlace6 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(30, 30, 158);
+    font-size: 18px;
+    height: 50px;
+    width: 100px;
+    display: block;
+}
+
+#tercerContenedorDivs {
+    background-color: rgb(186, 112, 216);
+    width: 400px;
+    height: 200px;
+    border-radius: 5px;
+    display: inline-block;
+
+}
+
+#enlace7 {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    height: 50px;
+    width: 100px;
     text-decoration: none;
+}
+
+#enlace7:hover {
+    color: rgb(247, 198, 39);
+    font-weight: bold;
+}
+
+#enlace8 {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    height: 50px;
+    width: 100px;
+    text-decoration: none;
+}
+
+#enlace8:hover {
+    color: rgb(247, 198, 39);
+    font-weight: bold;
+}
+
+#enlace9 {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    height: 50px;
+    width: 100px;
+    text-decoration: none;
+}
+
+#enlace9:hover {
+    color: rgb(247, 198, 39);
+    font-weight: bold;
 }
