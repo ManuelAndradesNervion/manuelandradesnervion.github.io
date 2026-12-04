@@ -1,35 +1,41 @@
 .div1 {
     background-color: rgb(190, 55, 55);
-    border-radius: 5px;
     width: 200px;
     height: 200px;
     background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e115763-e671-4271-923d-c111e3a68c64/d8oi48e-2af5ed17-4600-452a-b008-5e2d742327fb.png/v1/fill/w_500,h_500,q_80,strp/iso_pixel_car_10_500x500_by_iso1979_d8oi48e-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTAwIiwicGF0aCI6Ii9mLzBlMTE1NzYzLWU2NzEtNDI3MS05MjNkLWMxMTFlM2E2OGM2NC9kOG9pNDhlLTJhZjVlZDE3LTQ2MDAtNDUyYS1iMDA4LTVlMmQ3NDIzMjdmYi5wbmciLCJ3aWR0aCI6Ijw9NTAwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.TZuJFi1X6i2J9K1hy7s8C6Mn7V-9pSEKNHS0Q8a-Wg4);
     background-size: 50px;
     background-position: center;
     background-repeat: no-repeat;
-    border: 5px solid rgb(238, 215, 6);
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 4px;
+    border-color: rgb(36, 71, 185);
 }
 
 .div2 {
     background-color: rgb(55, 190, 55);
-    border-radius: 5px;
     width: 200px;
     height: 200px;
     background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e115763-e671-4271-923d-c111e3a68c64/d8oi48e-2af5ed17-4600-452a-b008-5e2d742327fb.png/v1/fill/w_500,h_500,q_80,strp/iso_pixel_car_10_500x500_by_iso1979_d8oi48e-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTAwIiwicGF0aCI6Ii9mLzBlMTE1NzYzLWU2NzEtNDI3MS05MjNkLWMxMTFlM2E2OGM2NC9kOG9pNDhlLTJhZjVlZDE3LTQ2MDAtNDUyYS1iMDA4LTVlMmQ3NDIzMjdmYi5wbmciLCJ3aWR0aCI6Ijw9NTAwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.TZuJFi1X6i2J9K1hy7s8C6Mn7V-9pSEKNHS0Q8a-Wg4);
     background-size: 50px;
     background-position: left bottom;
     background-repeat: repeat-x;
-    border: 5px solid rgb(238, 215, 6);
+    border-radius: 5px;
+    border-style: dashed;
+    border-width: 4px;
+    border-color: rgb(135, 58, 207);
 }
 
 .div3 {
     background-color: rgb(55, 55, 190);
-    border-radius: 5px;
     width: 200px;
     height: 200px;
     background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/0e115763-e671-4271-923d-c111e3a68c64/d8oi48e-2af5ed17-4600-452a-b008-5e2d742327fb.png/v1/fill/w_500,h_500,q_80,strp/iso_pixel_car_10_500x500_by_iso1979_d8oi48e-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTAwIiwicGF0aCI6Ii9mLzBlMTE1NzYzLWU2NzEtNDI3MS05MjNkLWMxMTFlM2E2OGM2NC9kOG9pNDhlLTJhZjVlZDE3LTQ2MDAtNDUyYS1iMDA4LTVlMmQ3NDIzMjdmYi5wbmciLCJ3aWR0aCI6Ijw9NTAwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.TZuJFi1X6i2J9K1hy7s8C6Mn7V-9pSEKNHS0Q8a-Wg4);
     background-size: 50px;
     background-position: right top;
     background-repeat: repeat-y;
-    border: 5px solid rgb(238, 215, 6);
+    border-radius: 5px;
+    border-style: double;
+    border-width: 4px;
+    border-color: rgb(235, 179, 28);
 }
