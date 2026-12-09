@@ -1,0 +1,29 @@
+#t2 {
+    border: 2px solid rgb(12, 72, 184);
+    border-radius: 5px;
+    width: 50%;
+    margin: auto;
+}
+
+#t2 td {
+    border: 2px solid rgb(94, 136, 216);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#t3 {
+    background-color: rgb(252, 247, 174);
+}
+
+.fila {
+    border: 2px solid rgb(12, 72, 184);
+    border-radius: 5px;
+    padding: 10px;
+    display: block;
+}
+
+.columna {
+    border: 2px solid rgb(94, 136, 216);
+    border-radius: 5px;
+    padding: 10px;
+}
