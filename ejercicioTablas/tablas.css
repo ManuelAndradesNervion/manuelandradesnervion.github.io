@@ -12,18 +12,27 @@
 }
 
 #t3 {
-    background-color: rgb(252, 247, 174);
+    width: 50%;
+    margin: auto;
+    background-color: rgb(247, 243, 198);
+    border: 1px solid rgb(12, 72, 184);
+    border-radius: 5px;
+    display: table;
 }
 
 .fila {
     border: 2px solid rgb(12, 72, 184);
     border-radius: 5px;
-    padding: 10px;
-    display: block;
+    display: table-row;
 }
 
 .columna {
     border: 2px solid rgb(94, 136, 216);
     border-radius: 5px;
-    padding: 10px;
+    display: table-cell;
+    width: 33.33%;
+}
+
+.texto {
+    text-align: center;
 }
